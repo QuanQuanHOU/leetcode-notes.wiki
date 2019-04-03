@@ -61,3 +61,4 @@ public:
     }
 };
 ```
+([参考网页](https://leetcode.com/problems/word-break/discuss/267755/C%2B%2B-100-timespace-with-BFS-%2B-memoization-(17-lines)))
